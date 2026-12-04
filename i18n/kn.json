@@ -2,7 +2,8 @@
 	"@metadata": {
 		"authors": [
 			"Dimension10",
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
 	"sitemetrics-anon-edits": "ಅನಾಮಧೇಯ ಸಂಪಾದನೆಗಳು",
@@ -12,5 +13,6 @@
 	"sitemetrics-edits": "ಸಂಪಾದನೆಗಳು",
 	"sitemetrics-foeships": "ವೈರತ್ವಗಳು",
 	"sitemetrics-images": "ಚಿತ್ರಗಳು",
-	"sitemetrics-new-users": "ಹೊಸ ಬಳಕೆದಾರರು"
+	"sitemetrics-new-users": "ಹೊಸ ಬಳಕೆದಾರರು",
+	"sitemetrics-video": "ವೀಡಿಯೊ"
 }
