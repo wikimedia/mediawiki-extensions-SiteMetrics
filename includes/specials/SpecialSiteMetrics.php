@@ -11,8 +11,8 @@
  * @link https://www.mediawiki.org/wiki/Extensions:SiteMetrics Documentation
  */
 
-use MediaWiki\MediaWikiServices;
 use MediaWiki\SpecialPage\SpecialPage;
+use Wikimedia\Rdbms\ILoadBalancer;
 use Wikimedia\Rdbms\IResultWrapper;
 
 class SiteMetrics extends SpecialPage {
@@ -20,7 +20,9 @@ class SiteMetrics extends SpecialPage {
 	/**
 	 * Constructor -- set up the new special page
 	 */
-	public function __construct() {
+	public function __construct(
+		private readonly ILoadBalancer $loadBalancer,
+	) {
 		parent::__construct( 'SiteMetrics' );
 	}
 
@@ -242,7 +244,7 @@ class SiteMetrics extends SpecialPage {
 
 		$statLink = SpecialPage::getTitleFor( 'SiteMetrics' );
 
-		$dbr = MediaWikiServices::getInstance()->getDBLoadBalancer()->getMaintenanceConnectionRef( DB_REPLICA );
+		$dbr = $this->loadBalancer->getMaintenanceConnectionRef( DB_REPLICA );
 
 		$isPostgreSQL = ( $dbr->getType() === 'postgres' );
 		// Note: MySQL/MariaDB %y %m %d arguments to DATE_FORMAT() produce output like

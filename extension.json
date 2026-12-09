@@ -25,7 +25,12 @@
 		"SiteMetrics": "includes/specials/SpecialSiteMetrics.php"
 	},
 	"SpecialPages": {
-		"SiteMetrics": "SiteMetrics"
+		"SiteMetrics": {
+			"class": "SiteMetrics",
+			"services": [
+				"DBLoadBalancer"
+			]
+		}
 	},
 	"ResourceFileModulePaths": {
 		"localBasePath": "",
