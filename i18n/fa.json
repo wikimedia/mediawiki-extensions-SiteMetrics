@@ -6,7 +6,8 @@
 			"Beginneruser",
 			"FarsiNevis",
 			"Mjbmr",
-			"Reza1615"
+			"Reza1615",
+			"LProfo"
 		]
 	},
 	"sitemetrics": "سایت متریکس",
@@ -80,8 +81,8 @@
 	"sitemetrics-profile-updates-day": "به‌روزرسانی‌های نمایه بر پایهٔ روز",
 	"sitemetrics-profile-updates-month": "روزآمدسازی‌های نمایه بر اساس ماه",
 	"sitemetrics-quizzes-created": "آزمون ایجاد شده",
-	"sitemetrics-quizzes-created-day": "سوالات آزمون ایجاد شده توسط روز",
-	"sitemetrics-quizzes-created-month": "سوالات آزمون ایجاد شده توسط ماه",
+	"sitemetrics-quizzes-created-day": "پرسش‌های آزمونک ایجادشده برپایهٔ روز",
+	"sitemetrics-quizzes-created-month": "پرسش‌های آزمونک ایجادشده برپایهٔ ماه",
 	"sitemetrics-quizzes-taken": "آزمون گرفته شده",
 	"sitemetrics-quizzes-taken-day": "آزمون‌های گرفته شده توسط روز",
 	"sitemetrics-quizzes-taken-month": "آزمون گرفته شده توسط ماه",
